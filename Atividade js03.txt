@@ -1,0 +1,77 @@
+Exemplo 1:
+
+let a = 15;
+let b = 4;
+
+console.log("Soma:", a + b);
+console.log("Subtração:", a - b);
+console.log("Multiplicação:", a * b);
+console.log("Divisão:", a / b);
+console.log("Resto:", a % b);
+console.log("Potência:", a ** b);
+
+Soma: 19
+Subtração: 11
+Multiplicação: 60
+Divisão: 3.75
+Resto: 3
+Potência: 50625
+
+Exemplo 2:
+
+let x = 10, y = 5, z = "10"
+
+console.log("x == y →", x == y);
+console.log("x === z →", x === z);
+console.log("x != y →", x != y);
+console.log("x > y →", x > y);
+console.log("x >= y →", x >= y);
+console.log("x < y →", x < y);
+
+x == y → false
+x === z → false
+x != y → true
+x > y → true
+x >= y → true
+x < y → false
+
+Exemplo 3:
+
+let a = true, b = false, c = true
+
+console.log("a && b →", a && b);
+console.log("a && c →", a && c);
+console.log("a || b →", a || b);
+console.log("b || c →", b || c);
+console.log("!a →", !a);
+console.log("!b →", !b);
+
+a && b → false
+a && c → true
+a || b → true
+b || c → true
+!a → false
+!b → true
+
+Exemplo 4:
+
+let idade = 17; let podeVotar = idade >= 16 ? "Pode votar" : "Não pode votar"; console.log(podeVotar);
+
+Pode Votar
+
+Exemplo 5:
+
+console.log("10 + 5 * 2 = ", 10 + 5 * 2)
+console.log("(10 + 5) * 2 =", (10 + 5) * 2)
+console.log("20 / 4 + 3 =", 20 / 4 + 3)
+console.log("20 / (4 + 3) =", 20 / (4 + 3))
+console.log("2 ** 3 + 4 =", 2 ** 3 + 4)
+console.log("2 ** (3 + 4) =", 2 ** (3 + 4));
+
+10 + 5 * 2 =  20
+(10 + 5) * 2 = 30
+20 / 4 + 3 = 8
+20 / (4 + 3) = 2.857142857142857
+2 ** 3 + 4 = 12
+2 ** (3 + 4) = 128
+
